@@ -1,11 +1,14 @@
 This Section explains the arguments that can be used with the ACT program. All arguments are optional and if you don't provide some of them assume a default value, which is explained bellow.
 
 Azure Custom Tasks - ACT v1.0
-Usage: python3 azure_custom_tasks.py [-j JSON] [-i INPUT] [-xslcedwfyvh] [-sI] [-sO] [-sS] [-sT]
 
+Usage: 
+```bash
+python3 azure_custom_tasks.py [-j JSON] [-i INPUT] [-xslcedwfyvh] [-sI] [-sO] [-sS] [-sT]
+```
 
-- **-j or --json** : Use the specified JSON file as the configuration file. This file must be in the .json format and contain all the required configuration strings. If you don’t provide this parameter, the **default value** is to consider the existence of a file named **config.json** in the current working directory. If the JSON file doesn’t exist, the program finishes with an error message. **You cannot run ACT without a configuration file.** We explain this file and all its parameters in its corresponding [section](configuration.md) of this wiki.
-- **-i or --input** : Use the strings in the INPUT file as inputs for the Tasks. It is expected that each line of this file contains one input description separated by comma, (1) the input string itself, (2) the input size, and (3) the required computing slots for this input, **only the first parameter is required, the other parameters are optional with default value 0 and 1 respectively**. We explain this in more detail in the [example 2](examples.md#2-splitting-files).
+- **-j or --json** : Use the specified JSON file as the configuration file. This file must be in the .json format and contain all the required configuration strings. If you don’t provide this parameter, the **default value** is to consider the existence of a file named **config.json** in the current working directory. If the JSON file doesn’t exist, the program finishes with an error message. **You cannot run ACT without a configuration file.** We explain this file and all its parameters in its corresponding [section](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Configuration-file) of this wiki.
+- **-i or --input** : Use the strings in the INPUT file as inputs for the Tasks. It is expected that each line of this file contains one input description separated by comma, (1) the input string itself, (2) the input size, and (3) the required computing slots for this input, **only the first parameter is required, the other parameters are optional with default value 0 and 1 respectively**. We explain this in more detail in the [example 2](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Examples#2-splitting-files).
 - **-x or --exec** : Start the Batch Service, Pool, Job and Tasks, execution with the parameters specified in the configuration file. If you don't supply any argument **(other then -j and -i)** this is the **default behavior of ACT**.
 - **-s or --show** : Show the debug information about the current execution: inputs, outputs, scripts and Tasks' commands.
 - **-sI or --show-inputs** : Shows the corresponding blobs from configured input.
