@@ -1,17 +1,10 @@
-
-[BACK HOME](home.md)
-
-
-# ACT Examples
-
-
 This set of examples show the capabilities of the ACT software in a scenario of Bioinformatics analysis.
 
-Before you start, you need to create or already have an account in the [Microsoft Azure Portal](https://portal.azure.com/). Then, log into the Portal and do the following steps:
+Before you start any of these examples, you need to create or already have an account in the [Microsoft Azure Portal](https://portal.azure.com/). Then, log into the Portal and do the following steps:
 
 * Create a Storage Account, your containers (input/output/scripts can be in the same container) and a SAS Token to access them.
 * Create a Batch Account and link it to your Storage Account.
-* Fill the configuration file with your data, specifically **all batch and storage parameters**.
+* Copy the configuration file from the example and fill it with your data, specifically **all batch and storage parameters**.
 * Upload the example script and input blobs to the defined container and path, accordingly with what is in the configuration file.
 
 ## 1. PRODIGAL - Parallelizing Gene Prediction Tasks From Large-Scale Metagenomic Data
@@ -64,7 +57,6 @@ requiredSlots = calculatedSlots if (input_size > maxTaskSlotSize) else 1
 
 This configuration will allow our Tasks to use the necessary resources for our input size, the following table shows how we used our resources in our case:
 
-| --- | --- | --- | --- | --- |
 | INPUT | SIZE | REQUIRED_SLOTS | COMPUTE TIME | COST |
 | --- | --- | --- | --- | --- |
 | mgm1238321 | 1.5MB | 1 | 25s | $ 0.001 |
@@ -77,4 +69,8 @@ This configuration will allow our Tasks to use the necessary resources for our i
 | mgm1239072 | 15000MB | 30 | 87s | $ 0.004 |
 
 
-[BACK HOME](home.md)
+## 2. Split Gene Prediction Files with bash command
+
+
+
+## 3. HMMER - Finding Antimicrobial Resistance Genes
