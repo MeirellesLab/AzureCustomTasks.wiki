@@ -4,6 +4,7 @@ Welcome to the ACT wiki. Here you will find information to get you started execu
 
 * [What is ACT?](#about)
 * [Installing ACT](#installation)
+* [How Microsoft Azure Batch Works?](https://github.com/MeirellesLab/AzureCustomTasks/wiki/How-Azure-Batch-Works%3F)
 * [ACT usage arguments](https://github.com/MeirellesLab/AzureCustomTasks/wiki/ACT-Arguments)
 * [ACT configuration file](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Configuration-file)
 * [ACT examples:](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Examples)
@@ -42,4 +43,4 @@ or if you have Python3 set as default python command, use:
 ```bash
 pip install -r requirements.txt
 ```
-Before start running your code we advise you to get to know the basics about [Microsoft Azure Batch Service](https://learn.microsoft.com/en-us/azure/batch/batch-technical-overview) to understand some terminology used here. We also explain the major points about an Azure Batch job [here](https://github.com/MeirellesLab/AzureCustomTasks/wiki/How-Azure-Batch-Works%3F)
+Before start running your code we advise you to get to know the basics about [Microsoft Azure Batch Service](https://learn.microsoft.com/en-us/azure/batch/batch-technical-overview) to understand some terminology used here. We also explain the major points about [How Microsoft Azure Batch Works?](https://github.com/MeirellesLab/AzureCustomTasks/wiki/How-Azure-Batch-Works%3F) here.
