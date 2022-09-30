@@ -6,7 +6,7 @@ There is no additional charge for using Batch. You only pay for the underlying r
 
 Batch works well with intrinsically parallel (also known as "embarrassingly parallel") workloads. These workloads have applications which can run independently, with each instance completing part of the work. When the applications are executing, they might access some common data, but they don't communicate with other instances of the application. Intrinsically parallel workloads can therefore run at a large scale, determined by the amount of compute resources available to run applications simultaneously.
 
-#Basic Workflow
+# Basic Workflow
 
 The following high-level workflow is typical of nearly all applications and services that use the Batch service for processing parallel workloads:
 
