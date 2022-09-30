@@ -17,7 +17,10 @@ The following high-level workflow is typical of nearly all applications and serv
 5. Add [tasks](https://learn.microsoft.com/en-us/azure/batch/jobs-and-tasks#tasks) to the job. Each task runs the application or script that you uploaded to process the data files it downloads from your Storage account. As each task completes, it can upload its output to Azure Storage.
 6. Monitor job progress and retrieve the task output from Azure Storage.
 
+***
+
 ![Microsoft Azure Batch Workflow](https://learn.microsoft.com/en-us/azure/batch/media/batch-technical-overview/tech_overview_03.png)
 
+***
 
 **Source: All information here comes from [Microsoft Azure Batch documentation](https://learn.microsoft.com/en-us/azure/batch/). For more details you can check it out directly.**
