@@ -4,7 +4,7 @@ Welcome to the ACT wiki. Here you will find information to get you started execu
 
 * [What is ACT?](#about)
 * [Installing ACT](#installation)
-* [How Microsoft Azure Batch Works?](https://github.com/MeirellesLab/AzureCustomTasks/wiki/How-Azure-Batch-Works%3F)
+* [How Azure Batch Works?](https://github.com/MeirellesLab/AzureCustomTasks/wiki/How-Azure-Batch-Works%3F)
 * [ACT usage arguments](https://github.com/MeirellesLab/AzureCustomTasks/wiki/ACT-Arguments)
 * [ACT configuration file](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Configuration-file)
 * [ACT examples:](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Examples)
