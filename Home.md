@@ -30,7 +30,7 @@ We invite you to read through this wiki to get more details about ACT usage and 
 
 ## Installation
 
-ACT was developed using Python 3 and runs from the command-line (i.e. terminal window in Linux or MacOSX, or at the DOS command-line in Windows). If you don't know if you have Python in your system, check out this [link](https://realpython.com/installing-python/). ACT requires Python v.3.6 or a later version.
+ACT was developed using Python 3 and runs from the command-line (i.e. terminal window in Linux or MacOSX, or at the DOS/PowerShell command-line in Windows). If you don't know if you have Python in your system, check out this [link](https://realpython.com/installing-python/). ACT requires Python v.3.6 or a later version.
 
 To get access to the [Azure SDK for Python](https://github.com/Azure/azure-sdk-for-python), it is also required the installation of some Azure libraries using the command:
 
