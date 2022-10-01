@@ -4,13 +4,13 @@ Welcome to the ACT wiki. Here you will find information to get you started execu
 
 * [What is ACT?](#about)
 * [Installing ACT](#installation)
-* [How Azure Batch Works?](/MeirellesLab/AzureCustomTasks/wiki/How-Azure-Batch-Works%3F)
-* [ACT usage arguments](/MeirellesLab/AzureCustomTasks/wiki/ACT-Arguments)
-* [ACT configuration file](/MeirellesLab/AzureCustomTasks/wiki/Configuration-file)
-* [ACT examples:](/MeirellesLab/AzureCustomTasks/wiki/Examples)
-  * [Gene prediction with Prodigal](/MeirellesLab/AzureCustomTasks/wiki/Examples#1-prodigal)
-  * [Splitting gene prediction files](/MeirellesLab/AzureCustomTasks/wiki/Examples#2-split_files)
-  * [Finding Antimicrobial resistance genes with HMMER](/MeirellesLab/AzureCustomTasks/wiki/Examples#3-hmmer)
+* [How Azure Batch Works?](How-Azure-Batch-Works%3F)
+* [ACT usage arguments](ACT-Arguments)
+* [ACT configuration file](Configuration-file)
+* [ACT examples:](Examples)
+  * [Gene prediction with Prodigal](Examples#1-prodigal)
+  * [Splitting gene prediction files](Examples#2-split_files)
+  * [Finding Antimicrobial resistance genes with HMMER](Examples#3-hmmer)
 
 
 ## About
