@@ -36,4 +36,4 @@ Keep in mind that the workflow described above is just one way to use Batch, and
 
 <br>
 
-> _**Source: All information here comes from [Microsoft Azure Batch documentation](https://learn.microsoft.com/en-us/azure/batch/). For more details you can check it out directly.**_
+> _**Source: All information in this page comes from the [Microsoft Azure Batch documentation](https://learn.microsoft.com/en-us/azure/batch/). For more details you can check it out directly.**_
