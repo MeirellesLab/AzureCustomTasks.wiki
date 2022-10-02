@@ -5,7 +5,7 @@ Welcome to the ACT wiki. Here, you will find information about how to start exec
 * [What is ACT?](#about)
 * [Installing ACT](#installation)
 * [How Azure Batch Works?](How-Azure-Batch-Works%3F)
-* [ACT usage arguments](ACT-Arguments)
+* [ACT usage arguments](ACT-Usage)
 * [ACT configuration file](Configuration-file)
 * [ACT examples:](Examples)
   * [Gene prediction with Prodigal](Examples#1-prodigal)
