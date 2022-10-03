@@ -8,9 +8,10 @@ Welcome to the ACT wiki. Here, you will find information about how to start exec
 * [ACT usage arguments](ACT-Usage)
 * [ACT configuration file](Configuration-file)
 * [ACT examples:](Examples)
-  * [Gene prediction with Prodigal](Examples#1-prodigal)
-  * [Splitting gene prediction files](Examples#2-split_files)
-  * [Finding Antimicrobial resistance genes with HMMER](Examples#3-hmmer)
+  * [Gene prediction with Prodigal](Example_1)
+  * [Splitting gene prediction files](Example_2)
+  * [Finding Antimicrobial resistance genes with HMMER](Example_3)
+  * [Simple Batch Example](Example_Simple_Batch)
 
 
 ## About
