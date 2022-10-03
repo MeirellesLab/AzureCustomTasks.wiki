@@ -14,7 +14,7 @@ Doesn't do:
 
 * **Create Storage containers**: ACT read and write blobs to already existing containers, but it doesn't manage any other storage operations.
 * **Automatically upload input to storage**: ACT expects that the input blobs are already in the defined input container. But if you have many inputs to upload, you can include in your task a setup process uploading the inputs in your own code before running your analysis. To do this use the argument _--input_ and add an input file that will contain your inputs' current location to access them from the cloud, or use the Azure Portal or other application to do it, like [AzCopy](https://learn.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10).
-* **Automatically upload scripts to storage or create applications**: ACT expects that your _tasks.command_ parameter call  only an already existing application or a script that you defined in _scripts.container_ parameter to be copied to the task.
+* **Automatically upload scripts to storage or create applications**: ACT expects that your _tasks.command_ parameter call  only an already existing application or a script that you defined in _storage.scripts.container_ parameter to be copied to the task.
 * **Test your script before running**: If your script has a syntax or execution error it will occur only after the creation and execution of the Tasks. All batch resources will be created and files transfered, having its on going costs untill all reasources are cleaned. To prevent unnecessary expenditure test your code on a small amount of low capacity VMs, before set up the real scenario.
 
 # ACT Arguments
