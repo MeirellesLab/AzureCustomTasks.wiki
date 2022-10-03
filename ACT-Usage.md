@@ -2,9 +2,9 @@
 
 Does:
 
-* **Centralizes all configuration parameters in a JSON file**: Managing the creation of the Azure Batch resources (Pool, Job and Tasks), instead of making multiple calls to the Microsoft Azure API for each configuration programmatically. Making it fast and easy to run your routines.
-* **Contains most important Microsoft Azure Batch Service features**: Providing easy access to many important commands, speeding up usage of those features.
-* **Automatically mounts storage containers to compute nodes**: The pool configuration can specify the storage containers to be mounted in the compute nodes and Tasks can read inputs and write outputs to it.
+* **Centralize all configuration parameters in a JSON file**: Managing the creation of the Azure Batch resources (Pool, Job and Tasks), instead of making multiple calls to the Microsoft Azure API for each configuration programmatically. Making it fast and easy to run your routines.
+* **Contain most important Microsoft Azure Batch Service features**: Providing easy access to many important commands, speeding up usage of those features.
+* **Automatically mount storage containers to compute nodes**: The pool configuration can specify the storage containers to be mounted in the compute nodes and Tasks can read inputs and write outputs to it.
 * **Multiple options to define the Task input**: Inputs can be blobs in a storage container or strings in a file. We can also filter them by existing Tasks and/or by existing output. Allowing the user to customize the new Tasks creation for the precise need.
 * **Custom function to calculate required computing slots for Tasks**: It’s possible to define, in the configuration file, a function to calculate the number of required computing slots for each Task, based on the input name and/or size. Optimizing the resource management and reducing costs.
 * **Built-in debug**: To show execution details (inputs/outputs/scripts/task commands) before, and while, running.
@@ -13,9 +13,9 @@ Does:
 Doesn't do:
 
 * **Create Storage containers**: ACT read and write blobs to already existing containers, but it doesn't manage any other storage operations.
-* **Automatically upload input to storage**: ACT expects that the input blobs are already in the defined input container. But if you have many inputs to upload, you can include in your task a setup process uploading the inputs in your own code before running your analysis. To do this use the argument _--input_ and add an input file that will contain your inputs' current location to access them from the cloud. Or use the Azure Portal or other application to do it like [AzCopy](https://learn.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10).
-* **Automatically upload scripts to storage or create applications**: You can call scripts from your task.command parameter ACT expects that your command parameter call  only vin your command parameter an already existing application or a script that you defined in script container parameter to be copied to the task.
-* **Test your script before running**
+* **Automatically upload input to storage**: ACT expects that the input blobs are already in the defined input container. But if you have many inputs to upload, you can include in your task a setup process uploading the inputs in your own code before running your analysis. To do this use the argument _--input_ and add an input file that will contain your inputs' current location to access them from the cloud, or use the Azure Portal or other application to do it, like [AzCopy](https://learn.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10).
+* **Automatically upload scripts to storage or create applications**: ACT expects that your _tasks.command_ parameter call  only an already existing application or a script that you defined in _scripts.container_ parameter to be copied to the task.
+* **Test your script before running**: If your script has a syntax or execution error it will occur only after the creation and execution of the Tasks. All batch resources will be created and files transfered, having its on going costs untill all reasources are cleaned. To prevent unnecessary expenditure test your code on a small amount of low capacity VMs, before set up the real scenario.
 
 # ACT Arguments
 
