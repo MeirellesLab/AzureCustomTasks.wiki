@@ -20,7 +20,7 @@ ACT is a tool to execute custom tasks in the Microsoft Azure Batch Service, supp
 
 This tool is perfect for promptly taking advantage of this batch cloud environment, allowing you to create multiple compute nodes with user-defined configurations for your application, speeding up the deployment and making the tasks less error prone, since it is highly reusable and minimizes the code that needs to be done to execute these tasks.
 
-Using ACT is really straightforward and to get you started you only need to:
+Using ACT is really straightforward and to get started you only need to:
 * Follow the [installation steps](#installation);
 * Write your task scripts;
 * Copy a configuration file from one of our [examples](Examples) and change it to reflect your scenario;
@@ -36,9 +36,9 @@ We invite you to read through this wiki to get more details about ACT usage and 
 
 ## Installation
 
-ACT was developed using Python 3 and runs from the command-line (i.e. terminal window in Linux or MacOSX, or at the DOS/PowerShell command-line in Windows). If you don't know if you have Python in your system check out this [link](https://realpython.com/installing-python/). ACT requires Python v.3.6 or a later version.
+ACT was developed using Python 3 and runs from the command-line (i.e. terminal window in Linux or MacOSX, or at the DOS/PowerShell command-line in Windows). If you don't know if you have Python in your system, check out this [link](https://realpython.com/installing-python/). ACT requires Python v.3.6 or a later version.
 
-Before you start, you have to download or clone our [repository](/MeirellesLab/AzureCustomTasks/) to you local machine.
+Before you start, you have to download or clone our [repository](/MeirellesLab/AzureCustomTasks/) to your local machine.
 
 Also, to get access to the [Azure SDK for Python](/Azure/azure-sdk-for-python), you have to install some Azure libraries, using the _requirements.txt_ file from our root directory and the following command:
 
@@ -46,7 +46,7 @@ Also, to get access to the [Azure SDK for Python](/Azure/azure-sdk-for-python), 
 pip3 install -r requirements.txt
 ```
 
-ACT is a single file application, it's placed in the directory _/src/act_, copy it from there to your working directory.
+ACT is a single file application, it's placed in the directory _/src/act_. Copy it from there to your working directory.
 
 Now, you are ready to start building your scripts and run them on the cloud. 
 
