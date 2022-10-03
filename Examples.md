@@ -7,8 +7,7 @@ Before you start any of these examples, you need to create or already have an ac
 * Copy the configuration file from the example and fill it with your data, specifically **all batch and storage parameters**.
 * Upload the example script and input blobs to the defined container and path, accordingly with what is in the configuration file.
 
-
-### Examples:
+***
 
 * [ACT examples:](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Examples)
   * [Gene prediction with Prodigal](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Example-1)
