@@ -1,4 +1,4 @@
-# What ACT *DOES and DOESN'T*:
+# What ACT *DOES and DOESN'T* do:
 
 Does:
 
@@ -10,7 +10,7 @@ Does:
 * **Built-in debug**: To show execution details (inputs/outputs/scripts/task commands) before, and while, running.
 * **Built-in custom log**: To help keep track of the Task events and profile the execution of the Task’s commands.
 
-Doesn't do:
+Doesn't:
 
 * **Create Storage containers**: ACT read and write blobs to already existing containers, but it doesn't manage any other storage operations.
 * **Automatically upload input to storage**: ACT expects that the input blobs are already in the defined input container. But if you have many inputs to upload, you can include in your task a setup process uploading the inputs in your own code before running your analysis. To do this use the argument _--input_ and add an input file that will contain your inputs' current location to access them from the cloud, or use the Azure Portal or other application to do it, like [AzCopy](https://learn.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10).
