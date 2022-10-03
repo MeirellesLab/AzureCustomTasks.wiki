@@ -1,6 +1,6 @@
 # THE config.json FILE
 
-The most important part of using **ACT** is the use of the configuration file. This file must contain all the details of the tasks that need to be executed. This will provide an easy customization and access to most features of the Microsoft Azure Batch Services.
+The most important part of using **ACT** is the use of the configuration file. This file must contain all the details of the tasks that need to be executed. This will provide uncomplicated customization and access to most features of the Microsoft Azure Batch Services.
 
 This file must contain a few required configuration strings and many optional (\*) ones. Bellow is a description of the current configuration strings of this tool:
 
@@ -51,18 +51,18 @@ This file must contain a few required configuration strings and many optional (\
 | tasks.inputs.outputFileExtension* | string | The file extension expected to be on the output blobs |
 | tasks.inputs.filterOutExistingBlobInOutputStorage* | bool | Specifies if should remove from input list the blobs that already have their correspondent output blob in the output storage |
 | tasks.inputs.filterOutExistingTaskInCurrentJob | bool | Specifies if should remove from input list the blobs that already have a Task assigned with the same input |
-| tasks.inputs.requiredSlotFormula | vector [string] | Used to assign an specific formula to calculate the required task slot of each Task. This formula should be written using Python syntax, can read any configuration parameter. Using $ before it's name and a dot for each hyerarchical level like '$pool.dedicatedNodeCount'. Has as builtin parameters inputName and inputSize |
+| tasks.inputs.requiredSlotFormula | vector [string] | Used to assign a specific formula to calculate the required task slot of each Task. This formula should be written using Python syntax, and can read any configuration parameter using $ before its name and a dot for each hierarchical level like '$pool.dedicatedNodeCount'. Has as built-in parameters inputName and inputSize |
 | tasks.inputs.order* | --- | Used to define the sorting order of the input list |
-| tasks.inputs.order.by* | string | Attribute to use to sort the list. Possible values are: **name, size or slot count**, the **default value is to order by name** |
+| tasks.inputs.order.by* | string | Attribute used to sort the list. Possible values are: **name, size or slot count**. The **default value is to order by name** |
 | tasks.inputs.order.type* | string | Used to define the sorting method, possible values are **asc or desc**, the **default value is asc** |
 | tasks.resources | --- | Used to define if resources should be copied to the Task node automatically |
-| tasks.resources.automaticInputsUpload | bool | Define if the input blobs should be copied to the Task working directory |
-| tasks.resources.automaticScriptsUpload | bool | Define if the script blobs should be copied to the Task working directory |
+| tasks.resources.automaticInputsUpload | bool | Define if it should be copy the input blobs to the Task working directory |
+| tasks.resources.automaticScriptsUpload | bool | Define if it should be copy the script blobs to the Task working directory |
 | tasks.logs | --- | Used to define what to do with log files after the Task goes to **completed state** |
 | tasks.logs.automaticUpload | bool | Define if logs are to be copied out of the Tasks when they finish |
 | tasks.logs.destinationPath* | string |  Define the destination path where to copy the logs from Tasks when they finish |
 | tasks.outputs | --- | Used to define what to do with the output after the Task goes to **successfully completed  state** |
-| tasks.outputs.automaticUpload | bool | Define if ouptut blobs are to be copied out of the Tasks when they finish |
+| tasks.outputs.automaticUpload | bool | Define if output blobs are to be copied out of the Tasks when they finish |
 | tasks.command | string | Define the Task commandLine |
 | tasks.retryCount | integer | Define the retry count of the Tasks |
 | tasks.retentionTimeInMinutes | integer | Define the time in minutes to retain the Task files in the compute node |
@@ -82,6 +82,6 @@ This file must contain a few required configuration strings and many optional (\
 | storage.output.path | string | Define the path of the outputs in the specified storage container |
 | storage.output.blobPrefix | string | Define the blobPrefix of the outputs in the specified storage container |
 | cleanup | --- | Used when call the free resources argument |
-| cleanup.timeoutInMinutes | integer | Defines the time-out in minutes for the clean up proccess. Terminate the proccess after this time, if it doesn't finish before that |
+| cleanup.timeoutInMinutes | integer | Defines the time-out in minutes for the cleanup process. Terminate the process after this time, if it does not finish before that |
 
 \* These parameters are optional if the include flag that comes before them is FALSE.
