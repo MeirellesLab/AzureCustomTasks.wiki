@@ -1,6 +1,6 @@
 # Hello World Example
 
-ACT's Hello World contains two files, the config.json and the inputs.csv. In the following lines we will explain in more details the execution of this example and the content of each of these files.
+ACT's Hello World contains two files, the config.json and the inputs.csv. In the following lines we will explain in more details the execution of this example and the contents of each of these files.
 
 Before run this example, you must setup the config credentials and create the storage output container (**_mydata_**).
 
@@ -59,8 +59,6 @@ Here, you can take a look in the entire config.json file content:
     "addCollectionStep":10,
     "inputs": {
       "areBlobsInInputStorage":false,
-      "filterOutExistingTaskInCurrentJob": false,
-      "taskSlotFormula": [ ]
     },
     "resources": {
       "automaticInputsUpload":false,
@@ -75,6 +73,7 @@ Here, you can take a look in the entire config.json file content:
       "automaticUpload":false
     },
     "command":"echo 'Hello world from the ACT Hello world sample!' && echo ",
+    "commandSuffix":"\"",
     "retryCount":0,
     "retentionTimeInMinutes":1000
   },
