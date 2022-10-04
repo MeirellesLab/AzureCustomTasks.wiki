@@ -8,7 +8,7 @@ It will create a pool with only one VM node (**_pool."lowPriorityNodeCount":1_**
 
 The inputs are set to not come from storage (**_tasks.inputs."areBlobsInInputStorage":false_**), so it needs to receive an input file on execution. 
 
-For each Task, ACT always execute the command from the parameter **_tasks."command"_** appended with its received input. **OBS: Always leave an open double quote in the command line because an unmatched final double quote is added after the input string**. You can find some guidance to create your command in the [recommended practices to wrap Linux commands in Azure Batch](https://github.com/Azure-Samples/azure-batch-samples/tree/master/Python/Batch#azure-batch-on-linux-best-practices). So, here for the first input, the Task command will be:
+For each Task, ACT always execute the command from the parameter **_tasks."command"_** appended with its received input. **OBS: Always leave an open double quote in the _task.command_ parameter because an unmatched final double quote is added after the input string**. You can find some guidance to create your command in the [recommended practices to wrap Linux commands in Azure Batch](https://github.com/Azure-Samples/azure-batch-samples/tree/master/Python/Batch#azure-batch-on-linux-best-practices). So, here for the first input, the Task command will be:
 
 ```bash
 bash -c "echo 'Hello world from the ACT Hello world sample!' && echo 'HELLO_WORLD 1'"
