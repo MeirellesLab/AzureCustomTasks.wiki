@@ -5,7 +5,7 @@ The most important part of using **ACT** is the use of the configuration file. T
 This file must contain a few required configuration strings and many optional (\*) ones. Bellow is a description of the current configuration strings of this tool:
 
 
-| Configuration attribute | Type | <div style="width:2900px">Description</div> |
+| Configuration attribute | Type | <div style="width:5000px">Description</div> |
 | --- | --- | -------------------- |
 | batch | --- | The batch account configuration |
 | batch.accountName | string | The name of the batch account on your Microsoft Azure Subscription to be used |
