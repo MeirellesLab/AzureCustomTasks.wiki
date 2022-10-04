@@ -18,7 +18,7 @@ Welcome to the ACT wiki. Here, you will find information about how to start exec
 
 ## About
 
-ACT is a tool to execute custom tasks in the Microsoft Azure Batch Service, supporting the creation and execution of parallelized jobs.
+ACT is a tool to execute customized tasks in the Microsoft Azure Batch cloud service, supporting the creation and execution of parallelized jobs.
 
 This tool is perfect for promptly taking advantage of this batch cloud environment, allowing you to create multiple compute nodes with user-defined configurations for your application, speeding up the deployment and making the tasks less error prone, since it is highly reusable and minimizes the code that needs to be done to execute these tasks.
 
@@ -35,6 +35,7 @@ python3 azure_custom_tasks.py -j my_config.json -i my_inputs.csv
 
 We invite you to read through this wiki to get more details about ACT usage and features. Also, feel free to [contact us](mailto:pablo.alessandro@gmail.com) if you still have any doubts or [create an issue here](/MeirellesLab/AzureCustomTasks/issues) if you run into any bugs.
 
+If you are new to cloud programming, we advise you to get to know the basics about [Microsoft Azure Batch Service](https://learn.microsoft.com/en-us/azure/batch/batch-technical-overview) to understand some terminology used here. We explain the major points about [How Microsoft Azure Batch Works](How-Azure-Batch-Works%3F) here. Also, check out and try to follow the [Azure Batch best practices](https://learn.microsoft.com/en-us/azure/batch/best-practices?source=recommendations) when using ACT.
 
 ## Installation
 
@@ -53,5 +54,3 @@ ACT is a single file application, it's placed in the directory _/src/act_. Copy 
 Now, you are ready to start building your scripts and run them on the cloud. 
 
 Check out our [examples](Examples) to get an overview of how to run your code.
-
-But... Before that, we advise you to get to know the basics about [Microsoft Azure Batch Service](https://learn.microsoft.com/en-us/azure/batch/batch-technical-overview) to understand some terminology used here. We explain the major points about [How Microsoft Azure Batch Works](How-Azure-Batch-Works%3F) here. Also, check out and try to follow the [Azure Batch best practices](https://learn.microsoft.com/en-us/azure/batch/best-practices?source=recommendations).
