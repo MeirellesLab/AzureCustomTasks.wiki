@@ -2,7 +2,9 @@
 
 ACT's Hello World contains two files, the config.json and the inputs.csv
 
-This config file has the minimal parameters required to run ACT. Most features are set to **_"include":false_** meaning that it will not be used. It will create a pool with only one VM node (**_"lowPriorityNodeCount":1_**) of the smaller type (**_"vmSize":"Standard_A1_v2"_**), that can execute up to 2 task slots at once (**_"taskSlotsPerNode":2_**), using the Ubuntu server 20.04 image ("**_vmConfiguration_**"). 
+This config file has the minimal parameters required to run ACT. Most features are set to **_false_** meaning that it will not be used. 
+
+It will create a pool with only one VM node (**_"lowPriorityNodeCount":1_**) of the smaller type (**_"vmSize":"Standard_A1_v2"_**), that can execute up to 2 task slots at once (**_"taskSlotsPerNode":2_**), using the Ubuntu server 20.04 image ("**_vmConfiguration_**"). 
 
 The inputs are set to not come from storage (**_inputs."areBlobsInInputStorage":false_**), so it needs to receive an input file on execution. 
 
