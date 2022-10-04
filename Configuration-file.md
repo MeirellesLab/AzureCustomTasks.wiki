@@ -2,7 +2,7 @@
 
 The most important part of using **ACT** is the use of the configuration file. This file must contain all the details of the tasks that need to be executed. This will provide uncomplicated customization and access to most features of the Microsoft Azure Batch Services.
 
-This file must contain a few required configuration strings and many optional[¹] ones. Bellow is a description of the current configuration strings of this tool:
+This file must contain a few required configuration strings and many optional[^1] ones. Bellow is a description of the current configuration strings of this tool:
 
 
 | Configuration attribute | Type | Description |
@@ -84,4 +84,4 @@ This file must contain a few required configuration strings and many optional[¹
 | cleanup | --- | Used when call the free resources argument |
 | cleanup.timeoutInMinutes | integer | Defines the time-out in minutes for the cleanup process. Terminate the process after this time, if it does not finish before that |
 
-[¹] These parameters are optional if the include parameter that comes before them is FALSE.
+[^1]: These parameters are optional if the include parameter that comes before them is FALSE.
