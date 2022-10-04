@@ -6,7 +6,7 @@ This file must contain a few required configuration strings and many optional (\
 
 
 | Configuration attribute | Type | Description |
-| --- | --- | --- |
+| --- | --- | -------------------- |
 | batch | --- | The batch account configuration |
 | batch.accountName | string | The name of the batch account on your Microsoft Azure Subscription to be used |
 | batch.accountKey | string | The corresponding batch account key, found in the Azure portal |
