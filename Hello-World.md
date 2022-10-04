@@ -13,7 +13,7 @@ ACT always execute, for each Task, the command from **_tasks."command"_** append
 ```bash
 bash -c "echo 'Hello world from the ACT Hello world sample!' && echo 'HELLO_WORLD 1'"
 ```
-**OBS: Always leave an open quote in the command line because an unmatched final quote is added after the input string**
+**OBS: Always leave an open double quote in the command line because an unmatched final double quote is added after the input string**
 
 You can find some guidance to create your command in the [recommended practices to wrap Linux commands in Azure Batch](https://github.com/Azure-Samples/azure-batch-samples/tree/master/Python/Batch#azure-batch-on-linux-best-practices)
 
