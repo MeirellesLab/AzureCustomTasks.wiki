@@ -4,20 +4,19 @@ ACT's Hello World contains two files, the config.json and the inputs.csv
 
 This config file has the minimal parameters required to run ACT. Most features are set to **_false_** meaning that it will not be used. 
 
-It will create a pool with only one VM node (**_pool."lowPriorityNodeCount":1_**) of the smaller type (**_pool."vmSize":"Standard_A1_v2"_**), that can execute up to 2 task slots at once (**_pool."taskSlotsPerNode":2_**), using the Ubuntu server 20.04 image (**_pool."vmConfiguration"_**). 
+Here, we create a pool with only one VM node (**_pool."lowPriorityNodeCount":1_**) of the smaller type (**_pool."vmSize":"Standard_A1_v2"_**), that can execute up to 2 task slots at once (**_pool."taskSlotsPerNode":2_**), using the Ubuntu server 20.04 image (**_pool."vmConfiguration"_**). 
 
 The inputs are set to not come from storage (**_tasks.inputs."areBlobsInInputStorage":false_**), so it needs to receive an input file on execution. 
 
 For each Task, ACT always execute the command from the parameter **_tasks."command"_** appended with its received input. **OBS: Always leave an open double quote in the _tasks.command_ parameter because an unmatched final double quote is added after the input string**. You can find some guidance to create your command in the [recommended practices to wrap Linux commands in Azure Batch](https://github.com/Azure-Samples/azure-batch-samples/tree/master/Python/Batch#azure-batch-on-linux-best-practices). So, here for the first input, the Task command will be:
 
 ```bash
-bash -c "echo 'Hello world from the ACT Hello world sample!' && echo 'HELLO_WORLD 1'"
+bash -c "echo 'Hello world from the ACT Hello world sample!' && echo 'HELLO WORLD 1'"
 ```
 
+The output will be placed in the log files (stdout.log and stderr.log from **_tasks.logs."pattern":"../std*"_**), that will be automatically uploaded (**_tasks.logs."automaticUpload":true_**) to the output container (**_storage.output."container":"mydata"_**) at folder '/logs/helloworld/' (**_tasks.logs."destinationPath":"logs/helloworld/"_**).
 
-The output will be placed on the log files (stdout.log and stderr.log from tasks.logs."pattern":"../std*"), that will be automatically uploaded (tasks.logs."automaticUpload":true) to the output container (storage.output."container":"mydata") at folder '/logs/helloworld/' (tasks.logs."destinationPath":"logs/helloworld/").
-
-Before run it, you only need to setup the config credentials and create the output container (**_mydata_**) and from the AzureCustomTask root folder use the command:
+Before run this examples, you must setup the config credentials and create the output container (**_mydata_**). Then, from the AzureCustomTask root folder use the command:
 
 ```bash
 # To preview the execution before send to cloud
@@ -118,15 +117,15 @@ Here, you can take a look in the entire config.json file content:
 And the input.csv:
 
 ```csv
-HELLO_WORLD_1
-HELLO_WORLD_2
-HELLO_WORLD_3
+HELLO WORLD 1
+HELLO WORLD 2
+HELLO WORLD 3
 ```
 
 Expected Output, from each stdout.log file will be:
 
-> Hello world from the ACT Hello world sample! on HELLO_WORLD_1
+> Hello world from the ACT Hello world sample! on HELLO WORLD 1
 
-> Hello world from the ACT Hello world sample! on HELLO_WORLD_2
+> Hello world from the ACT Hello world sample! on HELLO WORLD 2
 
-> Hello world from the ACT Hello world sample! on HELLO_WORLD_3
+> Hello world from the ACT Hello world sample! on HELLO WORLD 3
