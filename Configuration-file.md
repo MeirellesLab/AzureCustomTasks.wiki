@@ -84,4 +84,4 @@ This file must contain a few required configuration strings and many optional(\*
 | cleanup | --- | Used when call the free resources argument |
 | cleanup.timeoutInMinutes | integer | Defines the time-out in minutes for the cleanup process. Terminate the process after this time, if it does not finish before that |
 
-(*): These parameters are optional if the include parameter that comes before them is FALSE.
+* These parameters are optional if the include parameter that comes before them is FALSE.
