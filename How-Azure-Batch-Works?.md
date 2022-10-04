@@ -34,7 +34,7 @@ Step | Description
 
 Keep in mind that the workflow described above is just one way to use Batch, and there are many other features and options. See [Batch service workflow and resources](https://learn.microsoft.com/en-us/azure/batch/batch-service-workflow-features) for an overview of features such as pools, nodes, jobs, and tasks. Also, check out and try to follow the [Azure Batch best practices](https://learn.microsoft.com/en-us/azure/batch/best-practices?source=recommendations).
 
-See the latest [Batch service updates](https://azure.microsoft.com/updates/?product=batch).
+To see the latest news on Azure Batch go to the [Batch service updates](https://azure.microsoft.com/updates/?product=batch).
 
 <br>
 
