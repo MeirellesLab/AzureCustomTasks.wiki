@@ -52,20 +52,9 @@ requiredSlots = calculatedSlots if (input_size > maxTaskSlotSize) else 1
 # But we cannot define class, function or import.
 ```
 
-This setup will make our Tasks run without using excess resources. The following table shows how this will be presented in our example:
+This setup will make our Tasks run without using excess resources. 
 
-| INPUT | SIZE | REQUIRED_SLOTS | COMPUTE TIME | COST |
-| --- | --- | --- | --- | --- |
-| mgm1238321 | 1.5MB | 1 | 25s | $ 0.001 |
-| mgm1239072 | 15MB | 1 | 87s | $ 0.004 |
-| mgm1238321 | 150MB | 1 | 25s | $ 0.001 |
-| mgm1239072 | 500MB | 1 | 87s | $ 0.004 |
-| mgm1238321 | 1000MB | 2 | 25s | $ 0.001 |
-| mgm1239072 | 5000MB | 10 | 87s | $ 0.004 |
-| mgm1238321 | 10000MB | 20 | 25s | $ 0.001 |
-| mgm1239072 | 15000MB | 30 | 87s | $ 0.004 |
-
-You should try to run it yourself using the files from [our repository](https://github.com/MeirellesLab/AzureCustomTasks/tree/main/examples/1-prodigal)
+Try to running it yourself using the files from [our repository](https://github.com/MeirellesLab/AzureCustomTasks/tree/main/examples/1-prodigal)
 
 Remember to:
 * Place the config.json in your working directory
