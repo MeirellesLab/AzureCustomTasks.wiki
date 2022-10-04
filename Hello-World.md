@@ -8,8 +8,14 @@ It will create a pool with only one VM node (**_pool."lowPriorityNodeCount":1_**
 
 The inputs are set to not come from storage (**_tasks.inputs."areBlobsInInputStorage":false_**), so it needs to receive an input file on execution. 
 
-ACT always execute, for each Task, the command from **_tasks."command"_** in a bash call appended with its received input. In this case for the first input:
-> bash -c "echo 'Hello world from the ACT Hello world sample!' && echo 'HELLO_WORLD 1'"
+ACT always execute, for each Task, the command from **_tasks."command"_** appended with its received input. In this case for the first input:
+
+```bash
+bash -c "echo 'Hello world from the ACT Hello world sample!' && echo 'HELLO_WORLD 1'"
+```
+**OBS: Always leave an open quote in the command line because a final quote is added after the input string**
+
+You can find some guidance to create your command in the [recommended practices to wrap Linux commands in Azure Batch](https://github.com/Azure-Samples/azure-batch-samples/tree/master/Python/Batch#azure-batch-on-linux-best-practices)
 
 The output will be placed on the log files (stdout.log and stderr.log from tasks.logs."pattern":"../std*"), that will be automatically uploaded (tasks.logs."automaticUpload":true) to the output container (storage.output."container":"mydata") at folder '/logs/helloworld/' (tasks.logs."destinationPath":"logs/helloworld/").
 
