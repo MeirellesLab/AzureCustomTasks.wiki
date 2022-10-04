@@ -8,5 +8,5 @@
 * [ACT configuration file](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Configuration-file)
 * [ACT examples:](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Examples)
   * [Hello World Example](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Hello-World)
-  * [Simple Batch Example](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Simple-Batch_Example)
+  * [Simple Batch Example](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Simple-Batch-Example)
   * [Gene prediction with Prodigal](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Example-1)
