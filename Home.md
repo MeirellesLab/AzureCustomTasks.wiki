@@ -54,4 +54,4 @@ Now, you are ready to start building your scripts and run them on the cloud.
 
 Check out our [examples](Examples) to get an overview of how to run your code.
 
-But... Before that, we advise you to get to know the basics about [Microsoft Azure Batch Service](https://learn.microsoft.com/en-us/azure/batch/batch-technical-overview) to understand some terminology used here. We explain the major points about [How Microsoft Azure Batch Works](How-Azure-Batch-Works%3F) here.
+But... Before that, we advise you to get to know the basics about [Microsoft Azure Batch Service](https://learn.microsoft.com/en-us/azure/batch/batch-technical-overview) to understand some terminology used here. We explain the major points about [How Microsoft Azure Batch Works](How-Azure-Batch-Works%3F) here. Also, check out and try to follow the [Azure Batch best practices](https://learn.microsoft.com/en-us/azure/batch/best-practices?source=recommendations).
