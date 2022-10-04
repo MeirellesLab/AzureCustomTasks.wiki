@@ -2,6 +2,23 @@
 
 ACT's Hello World contains two files, the config.json and the inputs.csv
 
+This config file has the minimal parameters required to run ACT. Most features are set to **_"include":false_** meaning that it will not be used. It will create a pool with only one VM node (**_"lowPriorityNodeCount":1_**) of the smaller type (**_"vmSize":"Standard_A1_v2"_**), that can execute up to 2 task slots at once (**_"taskSlotsPerNode":2_**), using the Ubuntu server 20.04 image ("**_vmConfiguration_**"). 
+
+The inputs are set to not come from storage (**_inputs."areBlobsInInputStorage":false_**), so it needs to receive an input file on execution. 
+
+The output will be placed on the log files (stdout.log and stderr.log from logs."pattern":"../std*"), that will be automatically uploaded (logs."automaticUpload":true) to the output container (storage.output."container":"mydata") at folder '/logs/helloworld/' (logs."destinationPath":"logs/helloworld/").
+
+Before run it, you only need to setup the config credentials and create the output container (**_mydata_**) and from the AzureCustomTask root folder use the command:
+
+```bash
+# To preview the execution before send to cloud
+python3 src/act/azure_custom_tasks.py -j examples/helloworld/config.json -i examples/helloworld/inputs.csv -s
+# To run the command
+python3 src/act/azure_custom_tasks.py -j examples/helloworld/config.json -i examples/helloworld/inputs.csv
+```
+
+Here, you can take a look in the entire config.json file content:
+
 ```json
 {
   "batch": {
@@ -89,14 +106,18 @@ ACT's Hello World contains two files, the config.json and the inputs.csv
 }
 ```
 
-input.csv:
+And the input.csv:
+
 ```csv
 HELLO_WORLD_1
 HELLO_WORLD_2
 HELLO_WORLD_3
 ```
 
-Expected Output:
+Expected Output, from each stdout.log file will be:
+
 > Hello world from the ACT Hello world sample! on HELLO_WORLD_1
+
 > Hello world from the ACT Hello world sample! on HELLO_WORLD_2
+
 > Hello world from the ACT Hello world sample! on HELLO_WORLD_3
