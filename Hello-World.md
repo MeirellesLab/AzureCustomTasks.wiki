@@ -4,11 +4,14 @@ ACT's Hello World contains two files, the config.json and the inputs.csv
 
 This config file has the minimal parameters required to run ACT. Most features are set to **_false_** meaning that it will not be used. 
 
-It will create a pool with only one VM node (**_"lowPriorityNodeCount":1_**) of the smaller type (**_"vmSize":"Standard_A1_v2"_**), that can execute up to 2 task slots at once (**_"taskSlotsPerNode":2_**), using the Ubuntu server 20.04 image ("**_vmConfiguration_**"). 
+It will create a pool with only one VM node (**_pool."lowPriorityNodeCount":1_**) of the smaller type (**_pool."vmSize":"Standard_A1_v2"_**), that can execute up to 2 task slots at once (**_pool."taskSlotsPerNode":2_**), using the Ubuntu server 20.04 image "(**_pool."vmConfiguration"_**). 
 
-The inputs are set to not come from storage (**_inputs."areBlobsInInputStorage":false_**), so it needs to receive an input file on execution. 
+The inputs are set to not come from storage (**_tasks.inputs."areBlobsInInputStorage":false_**), so it needs to receive an input file on execution. 
 
-The output will be placed on the log files (stdout.log and stderr.log from logs."pattern":"../std*"), that will be automatically uploaded (logs."automaticUpload":true) to the output container (storage.output."container":"mydata") at folder '/logs/helloworld/' (logs."destinationPath":"logs/helloworld/").
+ACT always execute, for each Task, the command from **_tasks."command"_** in a bash call appended with its received input. In this case for the first input:
+> bash -c "echo 'Hello world from the ACT Hello world sample!' && echo 'HELLO_WORLD 1'"
+
+The output will be placed on the log files (stdout.log and stderr.log from tasks.logs."pattern":"../std*"), that will be automatically uploaded (tasks.logs."automaticUpload":true) to the output container (storage.output."container":"mydata") at folder '/logs/helloworld/' (tasks.logs."destinationPath":"logs/helloworld/").
 
 Before run it, you only need to setup the config credentials and create the output container (**_mydata_**) and from the AzureCustomTask root folder use the command:
 
