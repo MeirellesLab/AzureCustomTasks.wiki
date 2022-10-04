@@ -14,7 +14,7 @@ For each Task, ACT always execute the command from the parameter **_tasks."comma
 bash -c "echo 'Hello world from the ACT Hello world sample!' && echo 'HELLO WORLD 1'"
 ```
 
-The output will be placed in the log files (stdout.log and stderr.log from tasks.logs."pattern":"../std\*"), that will be automatically uploaded (**_tasks.logs."automaticUpload":true_**) to the output container (**_storage.output."container":"mydata"_**) at folder '/logs/helloworld/' (**_tasks.logs."destinationPath":"logs/helloworld/"_**).
+The output will be placed in the log files (stdout.log and stderr.log from **_tasks.logs."pattern":"../std\*"_**), that will be automatically uploaded (**_tasks.logs."automaticUpload":true_**) to the output container (**_storage.output."container":"mydata"_**) at folder '/logs/helloworld/' (**_tasks.logs."destinationPath":"logs/helloworld/"_**).
 
 Before run this examples, you must setup the config credentials and create the output container (**_mydata_**). Then, from the AzureCustomTask root folder use the command:
 
