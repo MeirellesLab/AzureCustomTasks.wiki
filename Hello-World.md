@@ -2,7 +2,7 @@
 
 ACT's Hello World contains two files, the config.json and the inputs.csv. In the following lines we will explain in more details the execution of this example and the contents of each of these files.
 
-Before run this example, you must [setup the config credentials and create the storage output container](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Examples#common-setup) (**_mydata_**).
+Before run this example, you must [setup the config credentials and create the storage output container](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Examples#common-setup)(**_mydata_**).
 
 Then, from the AzureCustomTask root folder use the command:
 
