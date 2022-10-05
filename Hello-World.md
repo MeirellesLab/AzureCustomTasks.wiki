@@ -104,7 +104,7 @@ Here, you can take a look in the entire config.json file content:
 
 This config file has the minimal parameters required to run ACT. Most features are set to **_false_** meaning that it will not be used. 
 
-Here, we create a pool with only one VM node (**_pool."lowPriorityNodeCount":1_**) of the smaller type (**_pool."vmSize":"Standard_A1_v2"_**), that can execute up to 2 task slots at once (**_pool."taskSlotsPerNode":2_**), using the Ubuntu server 20.04 image (**_pool."vmConfiguration"_**). 
+Here, we create a pool with only one VM node (**_pool."dedicatedNodeCount":1_**) of the smallest type (**_pool."vmSize":"Standard_A1_v2"_**), that can execute up to 2 task slots at once (**_pool."taskSlotsPerNode":2_**), using the Ubuntu server 20.04 image (**_pool."vmConfiguration"_**). 
 
 The inputs are set to not come from storage (**_tasks.inputs."areBlobsInInputStorage":false_**), so it needs to receive an input file on execution. 
 
@@ -116,13 +116,19 @@ HELLO WORLD 2
 HELLO WORLD 3
 ```
 
-For each Task, ACT always execute the command from the parameter **_tasks."command"_** appended with its received input, enclosed in single quotes followed by an unmatched double quote. **OBS: When using ACT, always leave an open double quote in the _tasks.command_ parameter to close the unmatched final double quote added after the input string**. You can find some guidance to create your command in the [recommended practices to wrap Linux commands in Azure Batch](https://github.com/Azure-Samples/azure-batch-samples/tree/master/Python/Batch#azure-batch-on-linux-best-practices). So, here for the first input, the Task command will be:
+Each line in this file represents the input string that will be passed to the Task.
+
+For each Task, ACT will execute the command from the parameter **_tasks."command"_** appended with its received input, enclosed in single quotes, followed by the **_tasks.commandSuffix_** parameter if it exists. 
+
+When creating you own commands try to follow the [recommended practices to wrap Linux commands in Azure Batch](https://github.com/Azure-Samples/azure-batch-samples/tree/master/Python/Batch#azure-batch-on-linux-best-practices). 
+
+In this example, for the first input, the Task commandLine will be:
 
 ```bash
-bash -c "echo 'Hello world from the ACT Hello world sample!' && echo 'HELLO WORLD 1'"
+bash -c "echo -n 'Hello world from the ACT Hello world example! on ' && echo  'HELLO WORLD 1' "
 ```
 
-The output will be placed in the log files (stdout.log and stderr.log from **_tasks.logs."pattern":"../std\*"_**), that will be automatically uploaded (**_tasks.logs."automaticUpload":true_**) to the output container (**_storage.output."container":"mydata"_**) at folder '/logs/helloworld/' (**_tasks.logs."destinationPath":"logs/helloworld/"_**).
+Each output will be placed in the Task log file (stdout.log and stderr.log from **_tasks.logs."pattern":"../std\*"_**), that will be automatically uploaded (**_tasks.logs."automaticUpload":true_**) to the output container (**_storage.output."container":"mydata"_**) at folder '/logs/helloworld/' (**_tasks.logs."destinationPath":"logs/helloworld/"_**).
 
 The content of the expected output, from each stdout.log file will be:
 
