@@ -63,8 +63,8 @@ This file must contain a few required configuration strings and many optional(\*
 | tasks.logs.destinationPath* | string |  Define the destination path where to copy the logs from Tasks when they finish |
 | tasks.outputs | --- | Used to define what to do with the output after the Task goes to **successfully completed  state** |
 | tasks.outputs.automaticUpload | bool | Define if output blobs are to be copied out of the Tasks when they finish |
-| tasks.command | string | Define the Task commandLine. For each Task the command executed will be appended with its received input, enclosed in single quotes, followed by the **_tasks.commandSuffix_** parameter if it exists. |
-| tasks.commandSuffix\* | string | Define the end of the Task commandLine. For each Task the **_command_** executed will be appended with its received input, enclosed in single quotes, followed by the **_tasks.commandSuffix_** parameter if it exists. **DEFAULT VALUE=""**|
+| tasks.command | string | Define the Task commandLine. For each Task the **_command_** executed will be appended with its received input, enclosed in single quotes, followed by the **_tasks.commandSuffix_** parameter if it exists. |
+| tasks.commandSuffix\* | string | Define the end of the Task commandLine. For each Task the **_command_** executed will be appended with its received input, enclosed in single quotes, followed by the **_tasks.commandSuffix_** parameter if it exists. **Default value is an empy string ("")**|
 | tasks.retryCount | integer | Define the retry count of the Tasks |
 | tasks.retentionTimeInMinutes | integer | Define the time in minutes to retain the Task files in the compute node |
 | storage | --- | The storage account configurations |
