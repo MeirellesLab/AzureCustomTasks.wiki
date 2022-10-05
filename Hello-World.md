@@ -25,8 +25,8 @@ Here, you can take a look in the entire config.json file content:
   },
   "pool": {
     "id":"PoolHelloWorld",
-    "dedicatedNodeCount":0,
-    "lowPriorityNodeCount":1,
+    "dedicatedNodeCount":1,
+    "lowPriorityNodeCount":0,
     "taskSlotsPerNode":2,
     "vmSize":"Standard_A1_v2",
     "vmConfiguration": {
@@ -58,7 +58,7 @@ Here, you can take a look in the entire config.json file content:
   "tasks": {
     "addCollectionStep":10,
     "inputs": {
-      "areBlobsInInputStorage":false,
+      "areBlobsInInputStorage":false
     },
     "resources": {
       "automaticInputsUpload":false,
@@ -72,7 +72,7 @@ Here, you can take a look in the entire config.json file content:
     "outputs": {
       "automaticUpload":false
     },
-    "command":"echo 'Hello world from the ACT Hello world sample!' && echo ",
+    "command":"bash -c \"echo -n 'Hello world from the ACT Hello world example! on ' && echo ",
     "commandSuffix":"\"",
     "retryCount":0,
     "retentionTimeInMinutes":1000
