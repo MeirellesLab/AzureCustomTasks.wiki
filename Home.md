@@ -21,7 +21,7 @@ ACT is a tool to execute customized tasks in the Microsoft Azure Batch Service, 
 
 This tool is perfect for promptly taking advantage of this batch cloud environment, allowing you to create multiple compute nodes with user-defined configurations for your application, speeding up the deployment and making the tasks less error prone, since it is highly reusable and minimizes the code that needs to be done to execute these tasks.
 
-Using ACT is really straightforward and to get started, you only need to:
+Using ACT is really straightforward and to get started, you have to:
 * Follow the [installation steps](#installation);
 * Write your task scripts;
 * Copy a configuration file from one of our [examples](Examples) and change it to reflect your scenario;
