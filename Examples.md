@@ -1,6 +1,6 @@
 This set of examples show some capabilities of the ACT software.
 
-### Common Setup
+## Common Setup
 
 Before you start any of these examples, you need to create or already have an account in the [Microsoft Azure Portal](https://portal.azure.com/). Then, log into the Portal and do the following steps:
 
