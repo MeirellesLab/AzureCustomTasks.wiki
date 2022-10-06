@@ -12,7 +12,7 @@ Our code is composed of 4 classes:
   * **AzureCustomTasks**: is our main class, it contains the main method and instantiates all other classes, redirecting the execution to each function according to the arguments and configuration parameters.
   * **InputHandler**: handles the user console interactions, the parse of the received command arguments and the yes/no query.
   * **ConfigurationReader**: handles the configuration file parse and load, creating the Azure authentication and connection strings and loading script, input and output blob names from Azure Storage.
-  * **AzureBatchUtils**: communicates with the Azure Batch service, performing all call and creating the resources needed to start the Task execution. 
+  * **AzureBatchUtils**: communicates with the Azure Batch service, performing all calls and creating the resources needed to start the Task execution. 
  
 For details in each of the methods consult [our code repository](https://github.com/MeirellesLab/AzureCustomTasks/tree/main/src/act). All methods and procedures executed are well documented.
 
