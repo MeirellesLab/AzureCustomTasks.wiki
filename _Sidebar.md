@@ -10,3 +10,4 @@
   * [Hello World Example](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Hello-World)
   * [Simple Batch Example](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Simple-Batch-Example)
   * [Gene prediction with Prodigal](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Example-1)
+* [Contributing](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Contributing)
