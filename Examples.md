@@ -1,4 +1,4 @@
-This set of examples show some capabilities of the ACT software.
+This set of examples shows some capabilities of the ACT software.
 
 ## Common Setup
 
