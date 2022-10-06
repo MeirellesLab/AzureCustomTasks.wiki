@@ -14,7 +14,8 @@ Before you start any of these examples, you need to create or already have an ac
 ***
 
 * [ACT examples:](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Examples)
-  * [Gene prediction with Prodigal](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Example-1)
-  * [Splitting gene prediction files](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Example-2)
-  * [Finding Antimicrobial resistance genes with HMMER](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Example-3)
-  * [Simple Batch Example](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Example-Simple-Batch)
+  * [Hello World Example](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Hello-World)
+  * [Simple Batch Example](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Simple-Batch-Example)
+  * [Gene prediction with Prodigal](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Prodigal-Example)
+  * [Splitting gene prediction files]()
+  * [Finding Antimicrobial resistance genes with HMMER]()
