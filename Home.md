@@ -20,7 +20,7 @@ Welcome to the ACT wiki. Here, you will find information about how to start exec
 
 ACT is a tool to execute customized tasks in the Microsoft Azure Batch Service, supporting the creation and execution of parallelized jobs.
 
-This tool is perfect for promptly taking advantage of this batch cloud environment, allowing you to create multiple compute nodes with user-defined configurations for your application, speeding up the deployment and making the tasks less error prone, since it is highly reusable and minimizes the code that needs to be done to execute these tasks.
+This tool is perfect for promptly taking advantage of this batch cloud environment, allowing you to create multiple compute nodes with user-defined configurations for your application, speeding up the deployment, and making the tasks less error-prone, since it is highly reusable and minimizes the code that needs to be done to execute these tasks.
 
 Using ACT is really straightforward and to get started, you have to:
 * Follow the [installation steps](#installation);
@@ -51,6 +51,6 @@ pip3 install -r requirements.txt
 
 ACT is a single file application, it's placed in the directory _/src/act_. Copy it from there to your working directory.
 
-Now, you are ready to start building your scripts and run them on the cloud. 
+Now, you are ready to start building your scripts and running them on the cloud. 
 
 Check out our [examples](Examples) to get an overview of how to run your code.
