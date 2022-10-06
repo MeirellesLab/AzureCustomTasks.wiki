@@ -1,20 +1,20 @@
 # Hello World Example
 
-ACT's Hello World contains two files, the config.json and the inputs.csv. In the following lines we will explain in more details the execution of this example and the contents of each of these files.
+ACT's Hello World contains two files, the config.json, and the inputs.csv. In the following lines, we will explain in more detail the execution of this example and the contents of each of these files.
 
-Before run this example, you must [setup the config credentials](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Examples#common-setup) and create the storage output container (**_mydata_**).
+Before running this example, you must [setup the config credentials](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Examples#common-setup) and create the storage output container (**_mydata_**).
 
-Then, from the AzureCustomTask root folder use the command:
+Then, from the AzureCustomTask root folder using the command:
 
 ```bash
-# To preview the execution before send to cloud
+# To preview the execution before sending it to the cloud
 python3 src/act/azure_custom_tasks.py -j examples/helloworld/config.json -i examples/helloworld/inputs.csv -s
 
 # To run the command
 python3 src/act/azure_custom_tasks.py -j examples/helloworld/config.json -i examples/helloworld/inputs.csv
 ```
 
-Here, you can take a look in the entire config.json file content:
+Here, you can take a look at the entire config.json file content:
 
 ```json
 {
@@ -102,13 +102,13 @@ Here, you can take a look in the entire config.json file content:
 }
 ```
 
-This config file has the minimal parameters required to run ACT. Most features are set to **_false_** meaning that it will not be used. 
+This config file has the minimal parameters required to run ACT. Most features are set to **_false_** meaning that they will not be used. 
 
 Here, we create a pool with only one VM node (**_pool."dedicatedNodeCount":1_**) of the smallest type (**_pool."vmSize":"Standard_A1_v2"_**), that can execute up to 2 task slots at once (**_pool."taskSlotsPerNode":2_**), using the Ubuntu server 20.04 image (**_pool."vmConfiguration"_**). 
 
 The inputs are set to not come from storage (**_tasks.inputs."areBlobsInInputStorage":false_**), so it needs to receive an input file on execution. 
 
-In this examples the contents of the inputs.csv is:
+In this example the contents of the inputs.csv are:
 
 ```csv
 HELLO WORLD 1
@@ -120,7 +120,7 @@ Each line in this file represents the input string that will be passed to the Ta
 
 For each Task, ACT will execute the command from the parameter **_tasks."command"_** appended with its received input, enclosed in single quotes, followed by the **_tasks.commandSuffix_** parameter if it exists. 
 
-When creating you own commands try to follow the [recommended practices to wrap Linux commands in Azure Batch](https://github.com/Azure-Samples/azure-batch-samples/tree/master/Python/Batch#azure-batch-on-linux-best-practices). 
+When creating your own commands try to follow the [recommended practices to wrap Linux commands in Azure Batch](https://github.com/Azure-Samples/azure-batch-samples/tree/master/Python/Batch#azure-batch-on-linux-best-practices). 
 
 In this example, for the first input, the Task commandLine will be:
 
@@ -130,7 +130,7 @@ bash -c "echo -n 'Hello world from the ACT Hello world example! on ' && echo  'H
 
 Each output will be placed in the Task log file (stdout.log and stderr.log from **_tasks.logs."pattern":"../std\*"_**), that will be automatically uploaded (**_tasks.logs."automaticUpload":true_**) to the output container (**_storage.output."container":"mydata"_**) at folder '/logs/helloworld/' (**_tasks.logs."destinationPath":"logs/helloworld/"_**).
 
-The content of the expected output, from each stdout.log file will be:
+The content of the expected output, from each stdout.log file, will be:
 
 > Hello world from the ACT Hello world sample! on HELLO WORLD 1
 
