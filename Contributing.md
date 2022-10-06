@@ -6,7 +6,7 @@ We welcome any developer that wishes to contribute to include new features or im
 
 To help you understand more about our code design, bellow is a UML diagram of ACT's classes:
 
-<img src="https://github.com/MeirellesLab/AzureCustomTasks/blob/main/ACT_UML.png" width="300">
+<img src="https://github.com/MeirellesLab/AzureCustomTasks/blob/main/ACT_UML.png" width="500">
 
 Our code is composed of 4 classes:
   * **AzureCustomTasks**: is our main class, it contains the main method and instantiates all other classes, redirecting the execution to each function according to the arguments and configuration parameters.
