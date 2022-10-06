@@ -12,7 +12,8 @@ Welcome to the ACT wiki. Here, you will find information about how to start exec
 * [ACT examples:](Examples)
   * [Hello World Example](Hello-World)
   * [Simple Batch Example](Simple-Batch-Example)
-  * [Gene prediction with Prodigal](Example-1)
+  * [Gene prediction with Prodigal](Prodigal-Example)
+* [Contributing](Contributing)
 
 
 ## About
