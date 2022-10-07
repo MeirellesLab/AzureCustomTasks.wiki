@@ -21,8 +21,8 @@ The following high-level workflow is typical of nearly all applications and serv
 
 ![Microsoft Azure Batch Workflow](https://learn.microsoft.com/en-us/azure/batch/media/batch-technical-overview/tech_overview_03.png)
 
-Step | Description
--- | --
+| Step | Description |
+| --- | --- |
 | 1. Upload **input files** and the **applications** to process those files to your Azure Storage account. | The input files can be any data that your application processes, such as financial modeling data, or video files to be transcoded. The application files can include scripts or applications that process the data, such as a media transcoder. |
 | 2. Create a Batch **pool** of compute nodes in your Batch account, a **job** to run the workload on the pool, and **tasks** in the job. | [Compute nodes](https://learn.microsoft.com/en-us/azure/batch/nodes-and-pools) are the VMs that execute your [tasks](https://learn.microsoft.com/en-us/azure/batch/jobs-and-tasks). Specify properties for your pool, such as the number and size of the nodes, a Windows or Linux VM image, and an application to install when the nodes join the pool. Manage the cost and size of the pool by using [Azure Spot VMs](https://learn.microsoft.com/en-us/azure/batch/batch-spot-vms) or by [automatically scaling](https://learn.microsoft.com/en-us/azure/batch/batch-automatic-scaling) the number of nodes as the workload changes.<br><br>When you add tasks to a job, the Batch service automatically schedules the tasks for execution on the compute nodes in the pool. Each task uses the application that you uploaded to process the input files. |
 | 3. Download **input files** and the **applications** to Batch | Before each task executes, it can download the input data that it will process to the assigned node. If the application isn't already installed on the pool nodes, it can be downloaded here instead. When the downloads from Azure Storage are complete, the task executes on the assigned node. |
