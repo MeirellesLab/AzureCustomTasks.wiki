@@ -1,4 +1,4 @@
-# [ACT v.1.0](https://github.com/MeirellesLab/AzureCustomTasks/wiki)
+# [ACT v.1.0](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Home)
 * [What is ACT?](https://github.com/MeirellesLab/AzureCustomTasks/wiki#about)
 * [Installing ACT](https://github.com/MeirellesLab/AzureCustomTasks/wiki#installation)
 * [How Azure Batch Works?](https://github.com/MeirellesLab/AzureCustomTasks/wiki/How-Azure-Batch-Works%3F)
