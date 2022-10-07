@@ -2,7 +2,7 @@ This set of examples shows some capabilities of the ACT software.
 
 ## Common Setup
 
-Before you start any of these examples, you need to create or already have an account in the [Microsoft Azure Portal](https://portal.azure.com/). Then, log into the Portal and do the following steps:
+Before starting any of these examples, you need to create or already have an account on the [Microsoft Azure Portal](https://portal.azure.com/). Then log in to the Portal and follow these steps:
 
 * [Create a Storage Account](https://learn.microsoft.com/en-us/azure/storage/common/storage-account-create?tabs=azure-portal), [your containers](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-containers-portal) (input/output/scripts can be in the same container) and a [SAS Token](https://improvado.io/docs/how-to-generate-an-azure-sas-token) to access them.
 * [Create a Batch Account](https://learn.microsoft.com/en-us/azure/batch/batch-account-create-portal) and link it to your Storage Account.
