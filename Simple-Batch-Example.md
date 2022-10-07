@@ -70,4 +70,4 @@ Finally, the **_tasks."command"_** and **_tasks."commandSuffix"_** specifies the
 ```bash
 bash -c "./my_script.sh 'taskdata0.txt' "
 ```
-After the execution check if the outputs for each Task placed in the logs correspond to each input file.
+After the execution check if the outputs for each Task placed in the logs, correspond to each input file.
