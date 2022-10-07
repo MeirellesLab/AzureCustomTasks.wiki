@@ -31,8 +31,8 @@ Here, you can take a look at what is new in config.json file content:
       "filterOutExistingTaskInCurrentJob": false,
     },
     "resources": {
-      "automaticInputsUpload":false,
-      "automaticScriptsUpload":false
+      "automaticInputsUpload":true,
+      "automaticScriptsUpload":true
     },
     "logs": {
       "automaticUpload":true,
@@ -57,4 +57,14 @@ Here, you can take a look at what is new in config.json file content:
     },
 ...
 ```
-The parameter **_tasks.inputs."areBlobsInInputStorage"_** is telling ACT to get its inputs from the configured input container which is mydata (**_storage.input."container":"mydata"_**)
+The parameter **_tasks.inputs."areBlobsInInputStorage"_** is telling ACT to get its inputs from the configured input container which is mydata (**_storage.input."container":"mydata"_**) **_tasks.inputs."areBlobsInInputStorage"_** 
+      "inputFileExtension":".txt",
+      "outputFileExtension":"",
+      "filterOutExistingBlobInOutputStorage": false,
+      "filterOutExistingTaskInCurrentJob": false,
+
+
+    "resources": {
+      "automaticInputsUpload":true,
+      "automaticScriptsUpload":true
+    },
