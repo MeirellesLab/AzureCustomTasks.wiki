@@ -17,5 +17,3 @@ Before starting any of these examples, you need to create or already have an acc
   * [Hello World Example](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Hello-World)
   * [Simple Batch Example](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Simple-Batch-Example)
   * [Gene prediction with Prodigal](https://github.com/MeirellesLab/AzureCustomTasks/wiki/Prodigal-Example)
-  * [Splitting gene prediction files]()
-  * [Finding Antimicrobial resistance genes with HMMER]()
