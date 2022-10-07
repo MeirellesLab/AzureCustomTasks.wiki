@@ -53,18 +53,20 @@ Here, you can take a look at what is new in config.json file content:
   "input": {
       "container":"mydata",
       "path":"inputs/",
-      "blobPrefix":""
+      "blobPrefix":"taskdata"
     },
 ...
 ```
-The parameter **_tasks.inputs."areBlobsInInputStorage"_** is telling ACT to get its inputs from the configured input container which is mydata (**_storage.input."container":"mydata"_**) **_tasks.inputs."areBlobsInInputStorage"_** 
-      "inputFileExtension":".txt",
-      "outputFileExtension":"",
-      "filterOutExistingBlobInOutputStorage": false,
-      "filterOutExistingTaskInCurrentJob": false,
+The parameter **_tasks.inputs."areBlobsInInputStorage"_** is telling ACT to get its inputs from the configured input container, which here is **_mydata_** (**_storage.input."container":"mydata"_**) inside folder **_inputs/_** (**_storage.input."path":"inputs"_**), notice that due to the parameter storage.input."blobPrefix":"taskdata" only the files that start with the string **_taskdata_** will be selected as inputs.
 
+The parameter **_tasks.inputs."inputFileExtension":".txt"_** defines the extension of the input files and **_tasks.inputs."outputFileExtension":"" define their expected output corresponding extension. The later, is required if you want to remove from the input list the inputs that already have their corresponding output in the storage. For this, you also need to put **_true_** in the parameter **_tasks.inputs."filterOutExistingBlobInOutputStorage"_**, but in this example, it is **_false_**.
 
-    "resources": {
-      "automaticInputsUpload":true,
-      "automaticScriptsUpload":true
-    },
+The **_tasks.inputs."filterOutExistingTaskInCurrentJob": false_**, can be used to filter from the input list the inputs that already have a task associated with it. This is useful if a specific input caused an error and you want to place it to run again. In this case, you only need to set this parameter to **_true_**, erase the failed Task, and run the command again. This avoids the need to write a new job only to re-execute failed Tasks.
+
+The parameters **_tasks.resources."automaticInputsUpload":true_** and **_tasks.resources."automaticScriptsUpload":true_** specifies that the input and script blobs must be copied to each Task, in their respective compute node. They will be placed in the current working directory of each Task and be executed from there.
+
+Finally, the **_tasks."command"_** and **_tasks."commandSuffix"_** specifies the command that will be sent to each Task. Which for the first input is:
+
+```bash
+bash -c "./my_script.sh 'taskdata0.txt' "
+```
