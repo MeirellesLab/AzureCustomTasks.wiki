@@ -2,7 +2,7 @@
 
 The [Prodigal Software](https://github.com/hyattpd/Prodigal) is a [widely used](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-11-119) tool, developed to predict protein-coding genes in prokaryotic genome data. Prodigal is known to be fast and accurately handling draft genomes and metagenomes, recognizing gaps, and partial genes, and identifying translation initiation sites.
 
-In our scenario, we had to analyze metagenomics sequencing data of more than 7000 *.fasta* files, with heterogeneous sizes ranging from 100MB to 25GB, totaling over 8TB of data.
+In our scenario, we had to analyze metagenomics sequencing data of more than 7000 *.fasta* files, with heterogeneous sizes ranging from 1MB to 30GB, totaling over 8TB of data.
 
 The analysis of metagenomic data poses big challenges, especially when we use large datasets. This has to be carefully accounted for since it requires a massive amount of CPU and memory to be executed, plus good disk space management to avoid system crashes such as memory limit, disk full, and other major performance and resource problems.
 
