@@ -17,7 +17,7 @@ python3 src/act/azure_custom_tasks.py -j examples/simplesbatch/config.json -s
 python3 src/act/azure_custom_tasks.py -j examples/simplebatch/config.json
 ```
 
-Here, you can take a look at what is new in config.json file content:
+Here, you can take a look at what is new in the config.json file content:
 
 ```json
 ...
@@ -70,3 +70,4 @@ Finally, the **_tasks."command"_** and **_tasks."commandSuffix"_** specifies the
 ```bash
 bash -c "./my_script.sh 'taskdata0.txt' "
 ```
+After the execution check if the outputs for each Task placed in the logs correspond to each input file.
