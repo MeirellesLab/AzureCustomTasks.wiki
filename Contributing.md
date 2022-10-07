@@ -8,7 +8,7 @@ To help you understand more about our code design below is the UML diagram of AC
 
 ***
 
-<img src="https://github.com/MeirellesLab/AzureCustomTasks/blob/main/ACT_UML.png" width="500">
+![](https://github.com/MeirellesLab/AzureCustomTasks/blob/main/ACT_UML.png)
 
 ***
 
